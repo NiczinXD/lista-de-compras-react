@@ -61,7 +61,7 @@ export function criarItemDaLista(item) {
     botaoRemover.classList.add("item-lista-button");
 
     const imagemRemover = document.createElement("img");
-    imagemRemover.src = "img/delete.svg";
+    imagemRemover.src = "imagens-do-projeto/delete.svg";
     imagemRemover.alt = "Remover";
 
     botaoRemover.addEventListener("click", function(){
@@ -75,7 +75,7 @@ export function criarItemDaLista(item) {
     botaoEditar.classList.add("item-lista-button")
 
     const imagemEditar = document.createElement("img");
-    imagemEditar.src = "img/edit.svg";
+    imagemEditar.src = "imagens-do-projeto/edit.svg";
     imagemEditar.alt = "Editar";
 
     botaoEditar.addEventListener("click", function(){
