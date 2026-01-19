@@ -1,13 +1,17 @@
 import ListaCompras from "../ListaCompras"
 import ListaComprados from "../ListaComprados"
-import './estilo.css'
+import styled from "styled-components"
+
+const Container = styled.div`
+    width: 100%;
+`
 
 function Listas () {
     return (
-        <div className="container-lista">
+        <Container className="container-lista">
             <ListaCompras/>
             <ListaComprados/>
-        </div>
+        </Container>
     )
 }
 
